@@ -231,9 +231,9 @@ window.SITE = {
 
   // ملفات الكتاب
   downloads: {
-    full_a4:      { file: "tahafut-full-a4.pdf",      name: "تهافت البصائر - النسخة الكاملة.pdf",       pages: 1157, mb: 5.7 },
-    summary_a4:   { file: "tahafut-summary-a4.pdf",   name: "تهافت البصائر - النسخة الملخصة.pdf",       pages: 714,  mb: 3.0 },
-    full_mobile:  { file: "tahafut-full-mobile.pdf",  name: "تهافت البصائر - نسخة الجوال الكاملة.pdf",  pages: 2500, mb: 6.7 },
-    summary_mobile:{ file: "tahafut-summary-mobile.pdf", name: "تهافت البصائر - نسخة الجوال الملخصة.pdf", pages: 1507, mb: 3.6 }
+    full_a4:      { file: "tahafut-full-a4.pdf",      name: "تهافت البصائر - النسخة الكاملة.pdf",       pages: 1076, mb: 6.6 },
+    summary_a4:   { file: "tahafut-summary-a4.pdf",   name: "تهافت البصائر - النسخة المختصرة.pdf",       pages: 433,  mb: 2.5 },
+    full_mobile:  { file: "tahafut-full-mobile.pdf",  name: "تهافت البصائر - نسخة الجوال الكاملة.pdf",  pages: 2251, mb: 7.5 },
+    summary_mobile:{ file: "tahafut-summary-mobile.pdf", name: "تهافت البصائر - نسخة الجوال المختصرة.pdf", pages: 717, mb: 2.6 }
   }
 };

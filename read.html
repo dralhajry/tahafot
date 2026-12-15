@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>اقرأ تهافت البصائر</title>
-<meta name="description" content="اقرأ «تهافت البصائر» فصلا فصلا، بالنسخة الكاملة أو الملخصة، مع شرح كل فصل بالفيديو.">
+<meta name="description" content="اقرأ «تهافت البصائر» فصلا فصلا، بالنسخة الكاملة أو المختصرة، مع شرح كل فصل بالفيديو.">
 <meta name="theme-color" content="#F2F1ED">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23BD3C47'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='Tahoma' font-weight='700'%3Eت%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css?v=10171535">
@@ -138,7 +138,7 @@ figure{margin:1.5em 0}figure img{margin:0 auto;border-radius:8px}figcaption{font
     <a class="home" href="index.html">تهافت البصائر</a>
     <span class="where" id="where"></span>
     <span class="spacer"></span>
-    <div class="seg" role="group" aria-label="النسخة"><button type="button" data-ed="full">الكاملة</button><button type="button" data-ed="sum">الملخصة</button></div>
+    <div class="seg" role="group" aria-label="النسخة"><button type="button" data-ed="full">الكاملة</button><button type="button" data-ed="sum">المختصرة</button></div>
     <button class="ib" id="aa" type="button" aria-expanded="false" aria-controls="prefs" aria-label="إعدادات القراءة">Aa</button>
   </div>
   <div class="progress" id="progress"></div>
@@ -174,7 +174,7 @@ const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const store = { get(k){ try { return localStorage.getItem(k); } catch(e) { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e) {} } };
 const root = document.documentElement, $ = id => document.getElementById(id);
-const ED_NAME = {full:'النسخة الكاملة', sum:'النسخة الملخصة'};
+const ED_NAME = {full:'النسخة الكاملة', sum:'النسخة المختصرة'};
 const TOC = {}, PARTS = {};
 const AUTO = {};
 const vidsReady = fetch('videos.json', {cache:'no-cache'}).then(r => r.json()).then(list => { (list||[]).forEach(v => { const m = String(v.title||'').match(/السؤال\s*([٠-٩0-9]+)/); if (m) { const n = m[1].replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)); if (!AUTO[n]) AUTO[n] = 'https://www.youtube.com/watch?v=' + v.id; } }); }).catch(() => {});
